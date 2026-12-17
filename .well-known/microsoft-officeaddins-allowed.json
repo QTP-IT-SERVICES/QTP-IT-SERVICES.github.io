@@ -1,1 +1,6 @@
 
+{
+  "allowed": [
+    "https://qtp-it-services.github.io/QTPSignatures/launchevent.js"
+  ]
+}
